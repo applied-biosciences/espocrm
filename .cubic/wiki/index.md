@@ -2,69 +2,72 @@
 
 > This directory is machine-managed by cubic. Edit wiki content through [cubic wiki settings](https://www.cubic.dev/wiki/applied-biosciences/espocrm) and custom instructions.
 
-Wiki version: 1
-Source commit: 18dad826776ccd4fc4998a6114a5eab01e3eb1da
+Wiki version: 2
+Source commit: e797a18be6c18eaa547a23c4a83d23f92d03153f
 Source branch: master
-Generated: 2026-12-04T04:53:03.707Z
+Generated: 2026-12-04T06:28:13.735Z
 
 ## Contents
 
 ### Overview
 
-- [Welcome to NuriVoyage](01-sec-overview/01-overview-home.md)
-- [Development Guidelines](01-sec-overview/02-dev-guidelines.md)
+- [Welcome & Introduction](01-section-overview/01-page-overview-home.md)
+- [Development Guidelines & Stages](01-section-overview/02-page-dev-guidelines.md)
 
 ### System Architecture
 
-- [System Architecture](02-sec-architecture/01-architecture-overview.md)
+- [High-Level Architecture Overview](02-section-architecture/01-page-architecture-overview.md)
+- [Directory Structure & Modules](02-section-architecture/02-page-directory-structure.md)
 
-### Core CRM Features
+### Core Features: CRM Foundation
 
-- [Accounts, Contacts, and Leads](03-sec-core-crm/01-core-crm-leads.md)
-- [Email Integration](03-sec-core-crm/02-core-crm-emails.md)
+- [Accounts, Contacts, and Leads](03-section-core-features-base/01-page-core-crm-leads.md)
+- [Email Integration](03-section-core-features-base/02-page-core-crm-emails.md)
+- [Calendars, Activities, and Tasks](03-section-core-features-base/03-page-core-crm-activities.md)
 
-### NuriVoyage Custom Features
+### Core Features: NuriVoyage Travel Modules
 
-- [Enquiries and Quotes](04-sec-nurivoyage/01-nuri-enquiries-quotes.md)
-- [Bookings and Itineraries](04-sec-nurivoyage/02-nuri-bookings-itineraries.md)
-- [Travellers and Travel Documents](04-sec-nurivoyage/03-nuri-travellers-documents.md)
-- [Supplier Catalogue and Import](04-sec-nurivoyage/04-nuri-catalogue-suppliers.md)
-- [Finance and Procurement](04-sec-nurivoyage/05-nuri-procurement-finance.md)
-- [Workflows and Reporting](04-sec-nurivoyage/06-nuri-workflows-reporting.md)
+- [Enquiries and Quotes](04-section-core-features-nuri/01-page-nuri-enquiries-quotes.md)
+- [Bookings and Itineraries](04-section-core-features-nuri/02-page-nuri-bookings-itineraries.md)
+- [Travellers and Passports](04-section-core-features-nuri/03-page-nuri-travellers-passports.md)
+- [Supplier Catalogue & Import](04-section-core-features-nuri/04-page-nuri-catalogue.md)
+- [Procurement, Invoices, and Payments](04-section-core-features-nuri/05-page-nuri-procurement-finance.md)
+- [Commissions and Settlements](04-section-core-features-nuri/06-page-nuri-commissions.md)
+- [Workflows and Performance Reporting](04-section-core-features-nuri/07-page-nuri-workflows.md)
 
-### Data Management & Flow
+### Data Management and Flow
 
-- [Metadata and Data Schema](05-sec-data/01-data-schema-metadata.md)
-- [File Storage and MinIO](05-sec-data/02-data-storage-minio.md)
+- [Metadata and Data Schema](05-section-data/01-page-data-schema-metadata.md)
+- [File Storage and MinIO Integration](05-section-data/02-page-data-storage-minio.md)
 
 ### Frontend Components
 
-- [Single-Page Application (Frontend)](06-sec-frontend/01-frontend-spa.md)
-- [Branding and Theming](06-sec-frontend/02-frontend-branding.md)
+- [Single-Page Application (SPA) Framework](06-section-frontend/01-page-frontend-spa.md)
+- [Branding, Theming, and UI](06-section-frontend/02-page-frontend-branding.md)
 
 ### Backend Systems
 
-- [REST API](07-sec-backend/01-backend-api.md)
-- [Services and Dependency Injection](07-sec-backend/02-backend-services.md)
-- [Background Jobs and Webhooks](07-sec-backend/03-backend-jobs-webhooks.md)
-- [PDF Generation and Printing](07-sec-backend/04-backend-pdf-printing.md)
+- [REST API and Routing](07-section-backend/01-page-backend-api.md)
+- [Dependency Injection & Services](07-section-backend/02-page-backend-services.md)
+- [Background Jobs and Daemons](07-section-backend/03-page-backend-jobs.md)
+- [PDF Generation and Printing](07-section-backend/04-page-backend-pdf.md)
 
-### Security & Governance
+### Security and Governance
 
-- [Roles and ACL](08-sec-security/01-security-acl-roles.md)
-- [Security Audit and Governance](08-sec-security/02-security-governance.md)
-- [Authentication and OAuth](08-sec-security/03-security-auth-oauth.md)
+- [Authentication, OAuth, & 2FA](08-section-security/01-page-security-auth.md)
+- [Roles and Access Control (ACL)](08-section-security/02-page-security-acl.md)
+- [Security Audit and Governance](08-section-security/03-page-security-governance.md)
+- [Portals and Integrations](08-section-security/04-page-security-portals.md)
 
 ### Extensibility and Customization
 
-- [Record Hooks](09-sec-extensibility/01-extensibility-hooks.md)
-- [Dynamic Logic and Formulas](09-sec-extensibility/02-extensibility-formula.md)
+- [Extensibility Mechanisms: Hooks and Logic](09-section-extensibility/01-page-extensibility-mechanisms.md)
 
-### Deployment & Infrastructure
+### Deployment and Infrastructure
 
-- [Local Docker Setup](10-sec-infrastructure/01-infrastructure-docker.md)
-- [AWS Deployment Prep](10-sec-infrastructure/02-infrastructure-aws.md)
+- [Local Docker Setup & Administration](10-section-infrastructure/01-page-infrastructure-docker.md)
+- [AWS Deployment Preparation](10-section-infrastructure/02-page-infrastructure-aws.md)
 
-### Testing & QA
+### Quality Assurance and Testing
 
-- [Quality Assurance and Testing](11-sec-testing/01-testing-smoke-uat.md)
+- [Automated Smoke Tests and UAT](11-section-qa/01-page-testing-qa.md)
